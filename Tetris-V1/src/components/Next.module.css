@@ -1,0 +1,12 @@
+.matrix {
+    display: table;
+    background-color: transparent;
+    padding: 0;
+    float: left;
+}
+
+.row {
+    display: table-row;
+    width: auto;
+    clear: both;
+}
